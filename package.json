@@ -1,0 +1,12 @@
+{
+  "name": "fb-video-pipeline",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "start": "node src/run.js", "dry": "DRY_RUN=1 node src/run.js" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.40.0",
+    "luxon": "^3.5.0",
+    "puppeteer": "^23.0.0",
+    "three": "0.160.0"
+  }
+}
