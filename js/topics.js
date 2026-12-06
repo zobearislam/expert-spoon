@@ -16,7 +16,7 @@ export async function planVideo(stats) {
     ? 'About 75% of the time pick a topic in the top-performing genres/slots and echo what the top videos do. About 25% of the time explore a genre with few or no videos.'
     : 'There is little data yet: explore a variety of genres.';
   const msg = await client.messages.create({
-    model: process.env.MODEL || 'claude-sonnet-5-5',
+    model: process.env.MODEL || 'claude-sonnet-5.5',
     max_tokens: 3000,
     system: SYSTEM,
     messages: [{
@@ -28,4 +28,4 @@ export async function planVideo(stats) {
   const plan = JSON.parse(text.replace(/```json|```/g, '').trim());
   if (!plan.scenes?.length) throw new Error('Bad plan: no scenes');
   return plan;
-    }
+}

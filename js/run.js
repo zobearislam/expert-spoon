@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import { refreshViews, summarize } from './analytics.js';
-import { planVideo } from './topic.js';
+import { planVideo } from './topics.js';
 import { makeVoiceover } from './tts.js';
 import { renderVideo } from './render.js';
 import { scheduleReel } from './post.js';

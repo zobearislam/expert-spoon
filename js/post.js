@@ -34,4 +34,4 @@ export async function scheduleReel({ file, description, publishAtUnix }) {
   });
   await j(await fetch(`${G}/${page}/video_reels?${p}`, { method: 'POST' }));
   return start.video_id;
-  }
+}

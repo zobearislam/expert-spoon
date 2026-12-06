@@ -39,4 +39,4 @@ export function summarize(history) {
     bottom5: sorted.slice(-5).map(pick),
     recentTitles: history.slice(-20).map(h => h.title),
   };
-                   }
+}

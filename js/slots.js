@@ -13,4 +13,4 @@ export function nextOpenSlot(history, tz, slots = ['00:00', '18:00'], minLeadMin
     }
   }
   return null;
-                                         }
+}

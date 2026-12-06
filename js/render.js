@@ -52,4 +52,4 @@ export async function renderVideo({ plan, durations, audioFile, outFile, workDir
     '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-shortest', '-movflags', '+faststart', outFile,
   ], { stdio: 'ignore' });
   return outFile;
-        }
+}
